@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry... 🌸</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Opening Screen -->
+    <div class="opening-screen" id="openingScreen">
+        <div class="opening-content">
+            <p class="opening-subtitle fade-in">For Someone Very Special</p>
+            <div class="heart-envelope fade-in">💌</div>
+            <button class="open-heart-btn fade-in" id="openHeartBtn">
+                Open My Heart
+            </button>
+        </div>
+        <div class="particles" id="particles"></div>
+    </div>
+
+    <!-- Main Experience -->
+    <div class="main-experience" id="mainExperience">
+        <!-- Falling Flowers -->
+        <div class="flowers-container" id="flowersContainer"></div>
+        
+        <!-- Slideshow -->
+        <div class="slideshow" id="slideshow">
+            <div class="slide active" data-index="0">
+                <img src="images/1.jpg" alt="Memory 1" onerror="this.src='https://via.placeholder.com/800x600/FFE4E1/E57373?text=Memory+1'">
+                <div class="slide-overlay"></div>
+                <div class="slide-message">
+                    <p class="typewriter-text">I'm sorry.</p>
+                </div>
+            </div>
+            
+            <div class="slide" data-index="1">
+                <img src="images/2.jpg" alt="Memory 2" onerror="this.src='https://via.placeholder.com/800x600/FFE4E1/E57373?text=Memory+2'">
+                <div class="slide-overlay"></div>
+                <div class="slide-message">
+                    <p class="typewriter-text">I know I hurt you.</p>
+                </div>
+            </div>
+            
+            <div class="slide" data-index="2">
+                <img src="images/3.jpg" alt="Memory 3" onerror="this.src='https://via.placeholder.com/800x600/FFE4E1/E57373?text=Memory+3'">
+                <div class="slide-overlay"></div>
+                <div class="slide-message">
+                    <p class="typewriter-text">I wish I could go back and change what happened.</p>
+                </div>
+            </div>
+            
+            <div class="slide" data-index="3">
+                <img src="images/4.jpg" alt="Memory 4" onerror="this.src='https://via.placeholder.com/800x600/FFE4E1/E57373?text=Memory+4'">
+                <div class="slide-overlay"></div>
+                <div class="slide-message">
+                    <p class="typewriter-text">Thank you for all the beautiful memories.</p>
+                </div>
+            </div>
+            
+            <div class="slide" data-index="4">
+                <img src="images/5.jpg" alt="Memory 5" onerror="this.src='https://via.placeholder.com/800x600/FFE4E1/E57373?text=Memory+5'">
+                <div class="slide-overlay"></div>
+                <div class="slide-message">
+                    <p class="typewriter-text">I understand if you need time.</p>
+                </div>
+            </div>
+            
+            <div class="slide" data-index="5">
+                <img src="images/1.jpg" alt="Memory 6" onerror="this.src='https://via.placeholder.com/800x600/FFE4E1/E57373?text=Memory+6'">
+                <div class="slide-overlay"></div>
+                <div class="slide-message">
+                    <p class="typewriter-text">I simply wanted to tell you how deeply sorry I am.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Final Screen -->
+        <div class="final-screen" id="finalScreen">
+            <img src="images/1.jpg" alt="Final" class="final-image" onerror="this.src='https://via.placeholder.com/800x600/FFE4E1/E57373?text=Thank+You'">
+            <div class="final-overlay"></div>
+            <div class="final-content">
+                <h1 class="final-title fade-in">Thank You</h1>
+                <p class="final-message fade-in">
+                    Thank you for taking the time<br>
+                    to read this.
+                </p>
+                <div class="final-hearts fade-in">❤️</div>
+                <button class="close-btn fade-in" id="closeBtn">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio -->
+    <audio id="bgMusic" loop>
+        <source src="music/apology.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
